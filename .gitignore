@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Large model/data files (optional — if you want to skip uploading them)
+gesture_model.h5
+gesture_data.csv
+label_classes.npy
+
+# VS Code / system files
+.vscode/
+.DS_Store
